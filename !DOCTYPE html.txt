@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gracias</title>
+</head>
+<body>
+  <h2>¡Gracias! Tu mensaje fue enviado correctamente.</h2>
+  <p>Pronto nos pondremos en contacto contigo.</p>
+</body>
+</html>
